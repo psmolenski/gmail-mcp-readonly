@@ -1,0 +1,8 @@
+.git
+.gitignore
+Dockerfile
+.dockerignore
+credentials.json
+token.json
+gmail-mcp
+*.md

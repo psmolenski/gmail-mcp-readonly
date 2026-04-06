@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gmail-readonly": {
+      "command": "/bin/bash",
+      "args": ["${workspaceFolder}/run.sh"]
+    }
+  }
+}
